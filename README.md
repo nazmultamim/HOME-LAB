@@ -558,11 +558,11 @@ Setup guides and troubleshooting notes will be added under `documentation/` as e
 
 ## Author / Connect
 
-**[Your Name]**
+**[Nazmul Islam Tamim]**
 Aspiring Linux System Administrator · DevOps Engineer · Network Engineer
 
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: *To be added*
-- Email: *To be added*
+- GitHub: [@nazmultamim](https://github.com/your-username)
+##- LinkedIn: *To be added*
+- Email: *nazmultamim921@gmail.com*
 
 *This is a living project. Documentation grows as the lab does.*
